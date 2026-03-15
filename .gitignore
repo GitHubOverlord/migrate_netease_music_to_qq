@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Build / Cache
+dist/
+build/
+.cache/
+
+# Local env
+.env
+.env.*
+
+# Sessions / exports (local data)
+netease_session.json
+qq_music_session.json
+exported_playlists/
+
+# Puppeteer download cache (optional)
+.local-chromium/
+

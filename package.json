@@ -1,0 +1,36 @@
+{
+  "name": "netease-to-qq-music-migrator",
+  "version": "1.0.0",
+  "description": "网易云音乐专辑迁移到QQ音乐的工具",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "netease",
+    "qq-music",
+    "music-migration",
+    "playlist"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "NeteaseCloudMusicApi": "^4.29.0",
+    "@jixun/qmweb-sign": "^2.0.0",
+    "axios": "^0.27.2",
+    "chalk": "^4.1.2",
+    "fs-extra": "^10.1.0",
+    "inquirer": "^7.3.3",
+    "jsqr": "^1.4.0",
+    "ora": "^5.4.1",
+    "pngjs": "^7.0.0",
+    "puppeteer": "^13.7.0",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "devDependencies": {
+    "@types/node": "^14.17.0"
+  }
+}
